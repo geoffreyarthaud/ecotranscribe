@@ -46,8 +46,8 @@ SHA256, version et configuration :
 |---|---|---|
 | `darwin-arm64` | source FFmpeg 9.0.2 + LAME 3.100 | LGPLv2.1+ |
 | `darwin-x64` | source FFmpeg 9.0.2 + LAME 3.100 | LGPLv2.1+ |
-| `win-x64` | BtbN 9.0.2 static | LGPLv2.1+ |
-| `linux-x64` | BtbN 9.0.2 static | LGPLv2.1+ |
+| `win-x64` | BtbN 9.1 static (miroir épinglé) | LGPLv2.1+ |
+| `linux-x64` | BtbN 9.1 static (miroir épinglé) | LGPLv2.1+ |
 
 ```bash
 # macOS : compilation LGPL depuis les sources
@@ -223,7 +223,14 @@ QT_QPA_PLATFORM=offscreen "/tmp/eco-tar/EcoTranscribe Desktop/EcoTranscribe Desk
   fragments en `SHA256SUMS.txt` et publie la release via
   `softprops/action-gh-release`.
 
-Aucun secret n'est requis pour construire les artefacts.
+Aucun secret n'est requis pour construire les artefacts. Les autobuilds
+BtbN sont purgés au bout de quelques jours : les binaires épinglés dans
+`ffmpeg.lock.json` sont miroités en assets de la release `ffmpeg-lgpl-9.1`
+de ce dépôt, vers laquelle pointe le lock.
+
+Mise à jour du pin ffmpeg : télécharger le nouvel autobuild BtbN, vérifier
+son SHA256, uploader les archives en assets de la release miroir, puis
+pointer `ffmpeg.lock.json` vers ces assets.
 
 ## Checklist avant release
 

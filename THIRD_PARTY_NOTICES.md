@@ -66,13 +66,16 @@ versionnés.
   `packaging/ffmpeg.lock.json`.
 - Aucun code source modifié par EcoTranscribe.
 
-### Windows x64 et Linux x64 — builds BtbN 9.0.2 LGPL
+### Windows x64 et Linux x64 — builds BtbN 9.1 LGPL
 
-- Source : <https://github.com/BtbN/FFmpeg-Builds>.
+- Source : <https://github.com/BtbN/FFmpeg-Builds> (branche 9.1,
+  autobuild-2026-12-09-12-43).
 - Licence : LGPLv2.1+.
 - Texte : `notices/COPYING.LGPLv2.1.txt`.
 - Source correspondante : <https://ffmpeg.org/download.html> et la release
-  BtbN épinglée dans `ffmpeg.lock.json`.
+  BtbN épinglée dans `ffmpeg.lock.json`. Les binaires sont miroités en
+  assets de la release `ffmpeg-lgpl-9.1` de ce dépôt (les autobuilds BtbN
+  sont purgés).
 - Aucun code source modifié par EcoTranscribe.
 
 ## LAME (libmp3lame)

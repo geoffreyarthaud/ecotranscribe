@@ -9,6 +9,10 @@
   puis transmis au moteur OpenRouter. Le CLI et les configurations proxy
   classiques (variables d'environnement, registre Windows, système macOS)
   conservent leur comportement.
+- Builds Windows/Linux : réépinglage des binaires ffmpeg/ffprobe BtbN sur
+  la branche 9.1 (l'autobuild 9.0.2 épinglé a été purgé par BtbN, ce qui
+  bloquait la release). Les binaires sont désormais miroités en assets de
+  release de ce dépôt, à l'abri de la purge des autobuilds.
 
 ## 0.4.0 — 2026-11-09
 

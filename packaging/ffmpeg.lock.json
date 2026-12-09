@@ -4,12 +4,12 @@
     "win-x64": {
       "sources": [
         {
-          "url": "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-11-05-12-48/ffmpeg-n9.0.2-47-gb204e94e90-win64-lgpl-9.0.zip",
-          "sha256": "9d557b1a39b9db87ff9b5cf7a4c2c3fd42e5f3d21c68714b2dd6e104bd48f715",
+          "url": "https://github.com/geoffreyarthaud/ecotranscribe/releases/download/ffmpeg-lgpl-9.1/ffmpeg-n9.1-16-gc287508b84-win64-lgpl-9.1.zip",
+          "sha256": "f3b13075fe36650a7c82bce4ca5a2c7f96cb1932dc84f149a89ffe16bbd5f7b9",
           "type": "zip",
           "files": {
-            "ffmpeg.exe": "ffmpeg-n9.0.2-47-gb204e94e90-win64-lgpl-9.0/bin/ffmpeg.exe",
-            "ffprobe.exe": "ffmpeg-n9.0.2-47-gb204e94e90-win64-lgpl-9.0/bin/ffprobe.exe"
+            "ffmpeg.exe": "ffmpeg-n9.1-16-gc287508b84-win64-lgpl-9.1/bin/ffmpeg.exe",
+            "ffprobe.exe": "ffmpeg-n9.1-16-gc287508b84-win64-lgpl-9.1/bin/ffprobe.exe"
           }
         }
       ]
@@ -17,12 +17,12 @@
     "linux-x64": {
       "sources": [
         {
-          "url": "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-11-05-12-48/ffmpeg-n9.0.2-47-gb204e94e90-linux64-lgpl-9.0.tar.xz",
-          "sha256": "06ef07fd9252e42ae0d5cd5d47c7b39db3e4264a792a2e4dbf56b36d3cbce5f5",
+          "url": "https://github.com/geoffreyarthaud/ecotranscribe/releases/download/ffmpeg-lgpl-9.1/ffmpeg-n9.1-16-gc287508b84-linux64-lgpl-9.1.tar.xz",
+          "sha256": "5ef2d6d6895e84f8008e271cf1bc2f267a344ef39cc524850e620207dd10936f",
           "type": "tar.xz",
           "files": {
-            "ffmpeg": "ffmpeg-n9.0.2-47-gb204e94e90-linux64-lgpl-9.0/bin/ffmpeg",
-            "ffprobe": "ffmpeg-n9.0.2-47-gb204e94e90-linux64-lgpl-9.0/bin/ffprobe"
+            "ffmpeg": "ffmpeg-n9.1-16-gc287508b84-linux64-lgpl-9.1/bin/ffmpeg",
+            "ffprobe": "ffmpeg-n9.1-16-gc287508b84-linux64-lgpl-9.1/bin/ffprobe"
           }
         }
       ]
